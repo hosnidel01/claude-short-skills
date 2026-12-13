@@ -1,0 +1,16 @@
+{
+  "name": "hosnidel-claude-short-skills",
+  "owner": {
+    "name": "hosnidel01"
+  },
+  "metadata": {
+    "description": "A collection of Claude skills for creating vertical short videos, captions, and Minecraft story videos."
+  },
+  "plugins": [
+    {
+      "name": "claude-short-skills",
+      "source": "./",
+      "description": "Four skills for cartoon 3D shorts, word-synced captions, Minecraft shorts, and Minecraft story videos."
+    }
+  ]
+}
