@@ -1,0 +1,14 @@
+{
+  "name": "claude-short-skills",
+  "version": "1.0.0",
+  "description": "Four Claude skills for cartoon 3D shorts, word-synced captions, Minecraft shorts, and Minecraft story videos.",
+  "author": {
+    "name": "hosnidel01"
+  },
+  "skills": [
+    "./skills/cartoon-3d-short",
+    "./skills/captions",
+    "./skills/minecraft-shorts",
+    "./skills/minecraft-story"
+  ]
+}
